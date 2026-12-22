@@ -1,38 +1,42 @@
-# Chisel — Releases
+# Chisel
 
-[Chisel](https://chisel-site-mu.vercel.app) is an AI-native, LaTeX-based research tool for macOS and Windows: manuscripts, numerics, figures, literature, and referee review in one project, with an AI that always has your whole project as context.
+Chisel is a desktop app for finding papers, writing LaTeX manuscripts and reviewing other authors’ work. This repository hosts [downloads](https://chisel-site-mu.vercel.app/#download), [release notes](https://github.com/wookshin26/chisel-releases/releases) and the [public issue tracker](https://github.com/wookshin26/chisel-releases/issues). The application source is private.
 
-This repository hosts **downloadable releases** and the **public issue tracker**. The application source lives in a private repository.
+## Choose a download
 
-## Download
+**Chisel 2.0.0-beta.1 is available for Apple Silicon Macs.** The current Windows beta includes the seven project workspaces and predates the integrated research home.
 
-Use the download page — **https://chisel-site-mu.vercel.app** — or the [Releases page](https://github.com/wookshin26/chisel-releases/releases). Each release carries the builds that exist for that version:
+| Platform | Private beta | Package |
+| --- | --- | --- |
+| macOS 13+ on Apple Silicon | [2.0.0-beta.1](https://github.com/wookshin26/chisel-releases/releases/tag/v2.0.0-beta.1) | ZIP, unnotarized |
+| Windows 11 x64 | [1.3.0-beta.4](https://github.com/wookshin26/chisel-releases/releases/tag/v1.3.0-beta.4) | Per-user installer, unsigned |
 
-| File                                                   | Platform                 |
-| ------------------------------------------------------ | ------------------------ |
-| `Chisel-<version>-PRIVATE-BETA-UNNOTARIZED-mac-arm64.zip` | macOS 13+, Apple Silicon |
-| `Chisel-<version>-PRIVATE-BETA-UNSIGNED-win-x64-setup.exe` | Windows 11, x64          |
+Private betas are for invited testers. Download the matching `.sha256` file and compare the checksum with the release notes before installing. If the values differ, stop. Keep Gatekeeper, SmartScreen and Defender enabled.
 
-The `.sha256` file beside a build is its checksum; the release notes repeat it.
+## Start with Chisel 2.0 on Mac
 
-## Private beta status
+[Research home](https://chisel-site-mu.vercel.app/guide/#research-home) brings together your active projects, new papers in your fields, reading list and review deadlines. All three tools come in one installation.
 
-Every build published so far is a **private beta for invited testers**: the macOS app is not notarized and the Windows installer is not signed.
+| Task | Where to start |
+| --- | --- |
+| Write or revise your paper | Choose **Main** to resume a project. Edit LaTeX beside the compiled PDF. Use the project’s **Review** workspace to prepare your response to referees. |
+| Find a paper for your project | In [Stonewall](https://chisel-site-mu.vercel.app/guide/#stonewall), refresh **Discovery**, save a paper with its PDF and choose **Send to Chisel**. The project gets a copy in **Papers**. Add the citation separately. |
+| Review someone else’s manuscript | Open confidential PDFs directly in [Loupe](https://chisel-site-mu.vercel.app/guide/#loupe), formerly Chisel Review. Link claims to evidence, then export separate reports for the authors and editor. Loupe leaves submission to you. |
 
-- **macOS**: on first launch, right-click `Chisel.app` → **Open**. If macOS reports the app as damaged, run `xattr -dr com.apple.quarantine /Applications/Chisel.app`.
-- **Windows**: SmartScreen shows "Windows protected your PC". Compare the SHA-256 in the release notes with `certutil -hashfile <installer> SHA256`, then choose **More info → Run anyway** only if it matches. The installer is per user and needs no administrator rights; `%APPDATA%\Chisel` survives upgrades and uninstalls.
-- Never disable Defender, SmartScreen, or Gatekeeper for a Chisel build. A build that asks for that did not come from us.
+## Upgrade and protect your data
 
-Betas from `v1.3.0-beta.0` on are marked *Pre-release*; the earlier `v1.0.0`–`v1.2.0` alphas are the same kind of build. Signed and notarized production releases will appear as normal releases marked *Latest* when that channel opens.
+Before opening 2.0 for the first time, close all three apps and back up their profiles, any projects stored elsewhere and exported reports. Chisel checks and copies older library and review data, leaving the originals and existing projects in place. Later edits in older versions won’t merge into 2.0. See [storage and backup](https://chisel-site-mu.vercel.app/guide/#storage).
 
-## Requirements
+Loupe keeps manuscripts, notes and deadlines in `Research/Reviews/`, outside home search and the shared library index. **Review inbox shows manuscript titles and deadlines.** Check what is visible before you share your screen. Chisel relies on OS account permissions and adds no file encryption. Restrict access to your backups.
 
-- macOS 13+ (Apple Silicon) or Windows 11 x64
-- [TeX Live](https://www.tug.org/texlive/) with `latexmk` — required for compilation
-- Python 3.11+ (or [uv](https://docs.astral.sh/uv/)) — for the Numerics workspace
-- Git — for snapshots and review diffs
+## Tools for specific tasks
 
-Chisel does not bundle these tools. The Proof workspace (Lean formal proofs) is an expert-facing experimental beta on macOS and, from v1.3.0-beta.4, Windows 11 x64: Windows supports reviewed Lean 4.19.0/4.33.0 checks, axiom audits, cursor goals, bounded source builds and pinned mathlib/selected stable Physlib preparation on local NTFS copies; advanced analysis, baselines, authoring and personal-library verification remain unavailable on Windows, and an exact external Elan/Lean toolchain must be installed separately.
+Reading PDFs in Stonewall and Loupe requires no TeX installation. Install these tools separately as needed.
+
+- [TeX Live](https://www.tug.org/texlive/) with `latexmk` for compilation.
+- Python 3.11+ or [uv](https://docs.astral.sh/uv/) for Numerics.
+- Git for snapshots and review diffs.
+- The exact Elan/Lean toolchain for the experimental **Proof** workspace. Windows support from 1.3.0-beta.4 covers Lean 4.19.0 and 4.33.0 checks, axiom audits, cursor goals, bounded source builds and preparation of pinned mathlib and selected stable Physlib versions on local NTFS copies. Advanced analysis, baselines, authoring and personal library verification remain unavailable on Windows.
 
 <!-- PLUGINS:BEGIN (generated by build/publishPlugins.cjs) -->
 
@@ -62,4 +66,4 @@ Then invoke `$chisel-status`. The connectors never read your API keys; they talk
 
 ## Bug reports
 
-Please open an [issue](https://github.com/wookshin26/chisel-releases/issues). The in-app **Report bug** button also lands here.
+Choose **Report bug** in Chisel or [open an issue](https://github.com/wookshin26/chisel-releases/issues). Include your app version, operating system and steps to reproduce. The tracker is public. Remove confidential titles, manuscript text and personal details from examples and screenshots.
