@@ -4,11 +4,11 @@ Chisel is a desktop app for finding papers, writing LaTeX manuscripts and review
 
 ## Choose a download
 
-**Chisel 2.0.0-beta.1 is available for Apple Silicon Macs.** The current Windows beta includes the seven project workspaces and predates the integrated research home.
+**Chisel 2.0.0-beta.2 is available for Apple Silicon Macs.** The current Windows beta includes the seven project workspaces and predates the integrated research home.
 
 | Platform | Private beta | Package |
 | --- | --- | --- |
-| macOS 13+ on Apple Silicon | [2.0.0-beta.1](https://github.com/wookshin26/chisel-releases/releases/tag/v2.0.0-beta.1) | ZIP, unnotarized |
+| macOS 13+ on Apple Silicon | [2.0.0-beta.2](https://github.com/wookshin26/chisel-releases/releases/tag/v2.0.0-beta.2) | ZIP, unnotarized |
 | Windows 11 x64 | [1.3.0-beta.4](https://github.com/wookshin26/chisel-releases/releases/tag/v1.3.0-beta.4) | Per-user installer, unsigned |
 
 Private betas are for invited testers. Download the matching `.sha256` file and compare the checksum with the release notes before installing. If the values differ, stop. Keep Gatekeeper, SmartScreen and Defender enabled.
@@ -19,7 +19,7 @@ Private betas are for invited testers. Download the matching `.sha256` file and 
 
 | Task | Where to start |
 | --- | --- |
-| Write or revise your paper | Choose **Main** to resume a project. Edit LaTeX beside the compiled PDF. Use the project’s **Review** workspace to prepare your response to referees. |
+| Write or revise your paper | Choose **Carve** on Research home to resume a project. Use the **Main** tab (⌘2) to edit LaTeX beside the compiled PDF. Use the project’s **Review** workspace to prepare your response to referees. |
 | Find a paper for your project | In [Stonewall](https://chisel-site-mu.vercel.app/guide/#stonewall), refresh **Discovery**, save a paper with its PDF and choose **Send to Chisel**. The project gets a copy in **Papers**. Add the citation separately. |
 | Review someone else’s manuscript | Open confidential PDFs directly in [Loupe](https://chisel-site-mu.vercel.app/guide/#loupe), formerly Chisel Review. Link claims to evidence, then export separate reports for the authors and editor. Loupe leaves submission to you. |
 
